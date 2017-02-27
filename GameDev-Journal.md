@@ -9,7 +9,7 @@ To be honest, because of my earlier work with game engines and Unity these assig
 Already known tool.
 
 ### Game ideas
-New game ideas are always hard to come up with. 
+New game ideas are always hard to come up with.    
 [Game Ideas](Game Ideas)
 
 ### Questions
