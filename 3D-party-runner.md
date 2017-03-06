@@ -1,6 +1,6 @@
 ## 3D party runner 
 
-![image](gamedev.png)
+![image](images/gamedev.png)
 
 ***What is the general flavor of the game? You can make references to other games, movies, books, or any other media if your game contains similar characters, actions, or ideas.***    
 Low-poly 3D Runner party game. Fast-paced party game where you compete to last the longest on the level. Run, jump, fling yourself with a hook, use power-ups to win the infinite race by eliminating your opponents (looping map), use speed boosts and environment to your advantage. First person camera with a side camera showing the map on small screen at the bottom. 
