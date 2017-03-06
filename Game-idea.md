@@ -16,9 +16,10 @@ Avoiding these can be done by running, jumping, sliding, using a hook to fling y
 Since the game is in first person, the player has to use a 2D camera on bottom to see what kind of obstacles are coming (A secondary camera from side)
 
 ***Does the game fall into an existing genre? If so, which one?***    
-First-person, platformer, Action, party game.
+First-person, platformer, Action, party game.    
 
-***Why would someone want to play this game? Who is the game’s target audience? ***    
+
+***Why would someone want to play this game? Who is the game’s target audience?***    
 The games competitive aspects should appeal to a lot of people. Party games are mostly played by groups of friends, who want to compete against each other.    
 
 ***What is the game’s setting? Where does it take place?***    
