@@ -10,7 +10,7 @@ Player is a competitor in a battle-royal runner, last player alive wins.
 ***Does the game have an avatar or other key character? Describe him/her/it.***    
 Preferably the game should have different characters to choose from, they could be any kind of humanoids. But at first there should be a genderless human.    
 
-*** What is the nature of the gameplay, in general terms? What kinds of challenges will the player face? What kinds of actions will the player take to overcome them? ***    
+***What is the nature of the gameplay, in general terms? What kinds of challenges will the player face? What kinds of actions will the player take to overcome them?***     
 Player avoids spikes, pitfalls, obstacles (like boxes), other players power-ups and of course too far distance to the first player will also kill you.    
 Avoiding these can be done by running, jumping, sliding, using a hook to fling yourself over obstacles (shot to the roof) and power-ups.    
 Since the game is in first person, the player has to use a 2D camera on bottom to see what kind of obstacles are coming (A secondary camera from side)
