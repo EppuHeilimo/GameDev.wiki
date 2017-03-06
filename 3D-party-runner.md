@@ -1,4 +1,4 @@
-## 3D party runner 
+## 3D Party Runner 
 
 ![image](https://github.com/EppuHeilimo/GameDev/blob/master/gamedev.png)
 
