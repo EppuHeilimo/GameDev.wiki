@@ -14,6 +14,7 @@ Preferably the game should have different characters to choose from, they could 
 Player avoids spikes, pitfalls, obstacles (like boxes), other players power-ups and of course too far distance to the first player will also kill you.    
 Avoiding these can be done by running, jumping, sliding, using a hook to fling yourself over obstacles (shot to the roof) and power-ups.    
 Since the game is in first person, the player has to use a 2D camera on bottom to see what kind of obstacles are coming (A secondary camera from side)
+The game area is looping obstacle course, which has a limited width (So players have to run near each other).
 
 ***Does the game fall into an existing genre? If so, which one?***    
 First-person, platformer, Action, party game.    
