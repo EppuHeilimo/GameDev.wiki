@@ -1,5 +1,7 @@
 ## 3D party runner 
 
+![image](/gamedev.png)
+
 ***What is the general flavor of the game? You can make references to other games, movies, books, or any other media if your game contains similar characters, actions, or ideas.***    
 Low-poly 3D Runner party game. Fast-paced party game where you compete to last the longest on the level. Run, jump, fling yourself with a hook, use power-ups to win the infinite race by eliminating your opponents (looping map), use speed boosts and environment to your advantage. First person camera with a side camera showing the map on small screen at the bottom. 
 Inspired by Speedrunners and Mirrors Edge. Basically first person Speedrunners.     
@@ -15,6 +17,7 @@ Player avoids spikes, pitfalls, obstacles (like boxes), other players power-ups 
 Avoiding these can be done by running, jumping, sliding, using a hook to fling yourself over obstacles (shot to the roof) and power-ups.    
 Since the game is in first person, the player has to use a 2D camera on bottom to see what kind of obstacles are coming (A secondary camera from side)
 The game area is looping obstacle course, which has a limited width (So players have to run near each other).
+
 
 ***Does the game fall into an existing genre? If so, which one?***    
 First-person, platformer, Action, party game.    
