@@ -9,7 +9,7 @@ Town management game where enemies are other towns. Towns can do business with e
 ## 3. Party in tower defense
 A party game where you build your defenses and offenses while the other players attack your outpost.
 
-## 4. [Party runner](3d party runner)
+## 4. [Party runner](3d-party-runner)
 Low-poly 3D Runner party game. Fast-paced party game where you compete to last the longest on the level. Run, jump, fling yourself with a hook, use power-ups to win the infinite race by eliminating your opponents. First person camera with a side camera showing the map on small screen at the bottom. 
 Inspired by Speedrunners and Mirrors Edge. Basically first person Speedrunners.     
 
