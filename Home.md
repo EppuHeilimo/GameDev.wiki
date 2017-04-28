@@ -1,1 +1,1 @@
-[Journal](GameDev Journal)
+[Journal](gamedev-journal)
